@@ -1,0 +1,25 @@
+name_a,address_a,name_b,address_b,same,category_a,category_b
+Joe's Cafe,12 King St,Joes Cafe,12 King Street,1,food,food
+City Pizza,4 Park Road,City Pizza AB,4 Park Rd,1,food,food
+Blue Gym,9 Lake Way,Blue Gym Center,9 Lake Way,1,fitness,fitness
+Nora Books,3 Hill St,Nora Bookshop,3 Hill Street,1,shop,shop
+Green Deli,7 Port Rd,Green Deli,7 Port Road,1,food,food
+Sun Salon,1 Elm St,Salon Sun,1 Elm Street,1,beauty,beauty
+Joe's Cafe,12 King St,Joe's Garage,80 Mill Road,0,food,auto
+City Pizza,4 Park Road,City Bank,15 Main St,0,food,finance
+Blue Gym,9 Lake Way,Blue Bar,22 Dock Lane,0,fitness,food
+Nora Books,3 Hill St,Nora Flowers,41 Oak Ave,0,shop,shop
+Green Deli,7 Port Rd,Green Dental,7 Port Rd,0,food,health
+Sun Salon,1 Elm St,Sun Market,60 West St,0,beauty,shop
+Max Burger,5 Sea St,Max Burgers,5 Sea Street,1,food,food
+City Gym,20 North Rd,City Gym,20 North Road,1,fitness,fitness
+Lily Spa,8 Rose Ln,Lily Spa & Beauty,8 Rose Lane,1,beauty,health
+Café Göteborg,2 Main St,Cafe Goteborg,2 Main Street,1,food,food
+Auto Fix,31 Mill Rd,AutoFix AB,31 Mill Road,1,auto,auto
+Book Corner,6 High St,The Book Corner,6 High Street,1,shop,shop
+Max Burger,5 Sea St,Max Bikes,90 Farm Road,0,food,shop
+City Gym,20 North Rd,City Gym,75 South Ave,0,fitness,fitness
+Lily Spa,8 Rose Ln,Lily Cafe,8 Rose Ln,0,beauty,food
+Sara Bakery,11 Park St,Sara Books,48 Lake Road,0,food,shop
+Nordic Dental,14 King St,Nordic Design,14 King St,0,health,shop
+Anna Hair,3 Oak Ave,Anna Flowers,66 Port Road,0,beauty,shop
